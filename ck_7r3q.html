@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>KitCut Cấp Key</title>
+<style>
+  * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  body {
+    margin: 0; padding: 18px; min-height: 100vh;
+    background: #11161d; color: #eef2f7;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .card {
+    width: 100%; max-width: 440px;
+    background: #1b222c; border: 1px solid #2d3848; border-radius: 16px;
+    padding: 20px; box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+  }
+  h1 { margin: 0 0 6px; font-size: 20px; color: #4fc3f7; }
+  .sub { font-size: 13px; color: #94a3b8; margin-bottom: 18px; }
+  label { display: block; font-size: 13px; font-weight: 600; color: #cbd5e1; margin-bottom: 6px; }
+  input, select {
+    width: 100%; padding: 13px 14px; font-size: 16px;
+    background: #0f141a; color: #fff; border: 1px solid #334155;
+    border-radius: 10px; outline: none; margin-bottom: 14px;
+  }
+  input:focus, select:focus { border-color: #38bdf8; }
+  .btn {
+    width: 100%; padding: 14px; font-size: 16px; font-weight: 700;
+    background: linear-gradient(135deg, #0284c7, #2563eb);
+    color: #fff; border: none; border-radius: 12px; cursor: pointer;
+  }
+  .btn:active { transform: scale(0.98); }
+  .out-box {
+    margin-top: 16px; padding: 14px; background: #0f141a;
+    border: 1px dashed #38bdf8; border-radius: 10px; display: none;
+  }
+  .key-text {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 13px; font-weight: 700; color: #4ade80;
+    word-break: break-all; margin-bottom: 10px;
+  }
+  .btn-copy {
+    width: 100%; padding: 10px; font-size: 14px; font-weight: 600;
+    background: #16a34a; color: #fff; border: none; border-radius: 8px; cursor: pointer;
+  }
+  .msg { margin-top: 10px; font-size: 13px; color: #fbbf24; min-height: 18px; }
+  [hidden] { display: none !important; }
+  .forget { margin-top: 14px; width: 100%; background: none; border: none; color: #64748b; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>🔑 KitCut KeyGen Mobile</h1>
+  <div class="sub">Trang riêng của người bán. Cần mật khẩu để dùng.</div>
+
+  <form id="lockBox" hidden>
+    <input type="text" name="username" autocomplete="username" value="KitCut KeyGen" hidden>
+    <label for="pw">Mật khẩu (chỉ nhập lần đầu trên máy này)</label>
+    <input id="pw" type="password" autocomplete="current-password">
+    <button class="btn" type="submit">🔓 MỞ KHÓA</button>
+  </form>
+
+  <div id="tool" hidden>
+  <label for="hwid">Mã Máy Khách Hàng (HWID)</label>
+  <input id="hwid" type="text" placeholder="VD: KC-7A9F-2C14-8B01" autocomplete="off" autocapitalize="characters">
+
+  <label for="plan">Thời Hạn Bản Quyền</label>
+  <select id="plan">
+    <option value="0" selected>Vĩnh viễn (Lifetime)</option>
+    <option value="1">Dùng thử 1 ngày</option>
+    <option value="3">Dùng thử 3 ngày</option>
+    <option value="7">Dùng thử 7 ngày</option>
+    <option value="30">Gói 30 ngày</option>
+    <option value="365">Gói 1 năm (365 ngày)</option>
+  </select>
+
+  <button class="btn" onclick="onGen()">⚡ TẠO KEY &amp; COPY</button>
+
+  <div id="outBox" class="out-box">
+    <div id="keyOut" class="key-text"></div>
+    <button class="btn-copy" onclick="copyKey()">📋 Copy Lại Key</button>
+  </div>
+  <button class="forget" type="button" onclick="forgetPhone()">Quên khóa trên máy này</button>
+  </div>
+  <div id="msg" class="msg"></div>
+</div>
+
+<script>
+// Ed25519 signing with BigInt (RFC 8032). Everything runs on this device, no network.
+let SEED_HEX = "";
+const LOCK = { salt: "af0c04bd88eae6880d6869cf90ccf1ba", data: "8bef0527c5efc51a37fdfb871076fed429bb235dc5f51ce9423fbdc1d989e143", rounds: 1000000, pub: "9e0692cf8f5f5e1224bf5d9a836cb2e9cd46d2dd1f13c546820b373eca619e1c" };
+
+const P = 2n ** 255n - 19n;
+const L = 2n ** 252n + 27742317777372353535851937790883648493n;
+const MASK64 = (1n << 64n) - 1n;
+const mod = (a, m = P) => ((a % m) + m) % m;
+
+function powMod(b, e, m = P) {
+  let r = 1n; b = mod(b, m);
+  while (e > 0n) { if (e & 1n) r = r * b % m; b = b * b % m; e >>= 1n; }
+  return r;
+}
+
+function intRoot(n, k) {          // floor of the k-th root
+  let lo = 0n, hi = 1n;
+  while (hi ** k <= n) hi <<= 1n;
+  while (hi - lo > 1n) { const mid = (lo + hi) >> 1n; if (mid ** k <= n) lo = mid; else hi = mid; }
+  return lo;
+}
+
+// SHA-512 constants are the first 64 fraction bits of the square / cube roots of the first primes
+const PRIMES = [];
+for (let n = 2n; PRIMES.length < 80; n++) if (PRIMES.every(p => n % p)) PRIMES.push(n);
+const K512 = PRIMES.map(p => intRoot(p << 192n, 3n) & MASK64);
+const H512 = PRIMES.slice(0, 8).map(p => intRoot(p << 128n, 2n) & MASK64);
+
+function sha512(bytes) {
+  const m = Array.from(bytes);
+  const bits = BigInt(m.length) * 8n;
+  m.push(0x80);
+  while (m.length % 128 !== 112) m.push(0);
+  for (let i = 15; i >= 0; i--) m.push(Number((bits >> BigInt(i * 8)) & 0xffn));
+  const H = H512.slice();
+  const rotr = (x, n) => ((x >> n) | (x << (64n - n))) & MASK64;
+  const w = new Array(80);
+  for (let off = 0; off < m.length; off += 128) {
+    for (let i = 0; i < 16; i++) {
+      let v = 0n;
+      for (let j = 0; j < 8; j++) v = (v << 8n) | BigInt(m[off + i * 8 + j]);
+      w[i] = v;
+    }
+    for (let i = 16; i < 80; i++) {
+      const s0 = rotr(w[i - 15], 1n) ^ rotr(w[i - 15], 8n) ^ (w[i - 15] >> 7n);
+      const s1 = rotr(w[i - 2], 19n) ^ rotr(w[i - 2], 61n) ^ (w[i - 2] >> 6n);
+      w[i] = (w[i - 16] + s0 + w[i - 7] + s1) & MASK64;
+    }
+    let [a, b, c, d, e, f, g, h] = H;
+    for (let i = 0; i < 80; i++) {
+      const S1 = rotr(e, 14n) ^ rotr(e, 18n) ^ rotr(e, 41n);
+      const ch = (e & f) ^ ((e ^ MASK64) & g);
+      const t1 = (h + S1 + ch + K512[i] + w[i]) & MASK64;
+      const S0 = rotr(a, 28n) ^ rotr(a, 34n) ^ rotr(a, 39n);
+      const maj = (a & b) ^ (a & c) ^ (b & c);
+      const t2 = (S0 + maj) & MASK64;
+      h = g; g = f; f = e; e = (d + t1) & MASK64;
+      d = c; c = b; b = a; a = (t1 + t2) & MASK64;
+    }
+    [a, b, c, d, e, f, g, h].forEach((v, i) => { H[i] = (H[i] + v) & MASK64; });
+  }
+  const out = [];
+  for (const x of H) for (let i = 7; i >= 0; i--) out.push(Number((x >> BigInt(i * 8)) & 0xffn));
+  return out;
+}
+
+const D = mod(-121665n * powMod(121666n, P - 2n));
+
+function addPoint(a, b) {
+  const e0 = mod((a[1] - a[0]) * (b[1] - b[0]));
+  const e1 = mod((a[1] + a[0]) * (b[1] + b[0]));
+  const e2 = mod(2n * a[3] * b[3] * D);
+  const e3 = mod(2n * a[2] * b[2]);
+  const e = e1 - e0, f = e3 - e2, g = e3 + e2, h = e1 + e0;
+  return [mod(e * f), mod(g * h), mod(f * g), mod(e * h)];
+}
+
+function mulPoint(s, point) {
+  let out = [0n, 1n, 1n, 0n];
+  while (s > 0n) { if (s & 1n) out = addPoint(out, point); point = addPoint(point, point); s >>= 1n; }
+  return out;
+}
+
+function basePoint() {
+  const y = mod(4n * powMod(5n, P - 2n));
+  const x2 = mod((y * y - 1n) * powMod(D * y * y + 1n, P - 2n));
+  let x = powMod(x2, (P + 3n) / 8n);
+  if (mod(x * x - x2)) x = mod(x * powMod(2n, (P - 1n) / 4n));
+  if (x & 1n) x = P - x;
+  return [x, y, 1n, mod(x * y)];
+}
+
+const leToInt = bytes => bytes.reduceRight((acc, b) => (acc << 8n) | BigInt(b), 0n);
+const intToLe32 = v => Array.from({ length: 32 }, (_, i) => Number((v >> BigInt(i * 8)) & 0xffn));
+
+function compress(point) {
+  const zi = powMod(point[2], P - 2n);
+  const x = mod(point[0] * zi), y = mod(point[1] * zi);
+  return intToLe32(y | ((x & 1n) << 255n));
+}
+
+function sign(seedBytes, message) {
+  const G = basePoint();
+  const h = sha512(seedBytes);
+  let a = leToInt(h.slice(0, 32));
+  a &= (1n << 254n) - 8n;
+  a |= 1n << 254n;
+  const pub = compress(mulPoint(a, G));
+  const r = leToInt(sha512(h.slice(32).concat(message))) % L;
+  const rs = compress(mulPoint(r, G));
+  const k = leToInt(sha512(rs.concat(pub, message))) % L;
+  return rs.concat(intToLe32((r + k * a) % L));
+}
+
+function base32(bytes) {
+  const abc = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567";
+  let out = "", buffer = 0, bits = 0;
+  for (const b of bytes) {
+    buffer = ((buffer << 8) | b) & 0xfff; bits += 8;
+    while (bits >= 5) { out += abc[(buffer >> (bits - 5)) & 31]; bits -= 5; }
+  }
+  if (bits) out += abc[(buffer << (5 - bits)) & 31];
+  return out;
+}
+
+const hexToBytes = hex => hex.match(/../g).map(x => parseInt(x, 16));
+
+function generateKey(hwidRaw, days) {
+  const clean = hwidRaw.replace(/\s/g, "").toUpperCase().replace(/-/g, "");
+  if (!/^KC[0-9A-F]{12}$/.test(clean)) {
+    throw new Error("Mã Máy không hợp lệ! Ví dụ đúng: KC-7A9F-2C14-8B01");
+  }
+  let expStr = "00000000";
+  if (days > 0) {
+    const dt = new Date();
+    dt.setDate(dt.getDate() + days);
+    const y = dt.getFullYear();
+    const m = String(dt.getMonth() + 1).padStart(2, "0");
+    const d = String(dt.getDate()).padStart(2, "0");
+    expStr = `${y}${m}${d}`;
+  }
+  const message = Array.from(new TextEncoder().encode(`KC2|${clean}|${expStr}`));
+  return `KC2-${expStr}-${base32(sign(hexToBytes(SEED_HEX), message))}`;
+}
+
+const STORE = "kc_unlocked_v1";
+const toHex = bytes => bytes.map(b => b.toString(16).padStart(2, "0")).join("");
+
+function publicKeyHex(seedBytes) {
+  const h = sha512(seedBytes);
+  let a = leToInt(h.slice(0, 32));
+  a &= (1n << 254n) - 8n;
+  a |= 1n << 254n;
+  return toHex(compress(mulPoint(a, basePoint())));
+}
+
+async function unlockSeed(password) {
+  const material = await crypto.subtle.importKey("raw",
+    new TextEncoder().encode(password.trim().normalize("NFC")), "PBKDF2", false, ["deriveBits"]);
+  const bits = new Uint8Array(await crypto.subtle.deriveBits(
+    { name: "PBKDF2", salt: new Uint8Array(hexToBytes(LOCK.salt)), iterations: LOCK.rounds, hash: "SHA-256" },
+    material, 256));
+  const seed = toHex(hexToBytes(LOCK.data).map((b, i) => b ^ bits[i]));
+  return publicKeyHex(hexToBytes(seed)) === LOCK.pub ? seed : "";
+}
+
+function remembered() {
+  try {
+    const seed = localStorage.getItem(STORE) || "";
+    return /^[0-9a-f]{64}$/.test(seed) && publicKeyHex(hexToBytes(seed)) === LOCK.pub ? seed : "";
+  } catch (e) { return ""; }
+}
+
+function show(unlocked) {
+  document.getElementById("lockBox").hidden = unlocked;
+  document.getElementById("tool").hidden = !unlocked;
+}
+
+async function onUnlock(event) {
+  if (event) event.preventDefault();
+  const msg = document.getElementById("msg");
+  msg.textContent = "Đang mở khóa...";
+  let seed = "";
+  try { seed = await unlockSeed(document.getElementById("pw").value); }
+  catch (e) { msg.textContent = "❌ Trình duyệt này không mở khóa được: " + e.message; return; }
+  if (!seed) { msg.textContent = "❌ Sai mật khẩu."; return; }
+  SEED_HEX = seed;
+  try { localStorage.setItem(STORE, seed); msg.textContent = ""; }
+  catch (e) { msg.textContent = "Máy không cho ghi nhớ, lần sau phải nhập lại."; }
+  document.getElementById("pw").value = "";
+  show(true);
+}
+
+function forgetPhone() {
+  try { localStorage.removeItem(STORE); } catch (e) {}
+  SEED_HEX = "";
+  document.getElementById("outBox").style.display = "none";
+  document.getElementById("msg").textContent = "Đã xóa khóa khỏi máy này.";
+  show(false);
+}
+
+function copyKey() {
+  const el = document.getElementById("keyOut"), msg = document.getElementById("msg");
+  const txt = el.textContent;
+  if (!txt) return;
+  const manual = () => {
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    msg.textContent = "Chưa copy tự động được: key đã bôi sẵn, hãy bấm Copy trên màn hình.";
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(() => { msg.textContent = "✅ Đã copy Key. Dán gửi khách."; }).catch(manual);
+  } else {
+    manual();
+  }
+}
+
+function onGen() {
+  const msg = document.getElementById("msg"), box = document.getElementById("outBox");
+  msg.textContent = "";
+  try {
+    if (!SEED_HEX) throw new Error("Chưa mở khóa.");
+    const days = parseInt(document.getElementById("plan").value, 10) || 0;
+    document.getElementById("keyOut").textContent = generateKey(document.getElementById("hwid").value, days);
+    box.style.display = "block";
+    copyKey();
+  } catch (e) {
+    box.style.display = "none";
+    msg.textContent = "❌ " + e.message;
+  }
+}
+
+document.getElementById("lockBox").addEventListener("submit", onUnlock);
+SEED_HEX = remembered();
+show(!!SEED_HEX);
+</script>
+</body>
+</html>
