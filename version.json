@@ -1,5 +1,7 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Cat toc anime & model nang sieu nhanh, mep cat min & day cat gon mat"
+  "notes": "Cắt khít không hở, sửa khớp mộng, bảo mật mới",
+  "sha256": "5483c308f41d533d7c8670a3fc82d47336a8796df0bd7d1279b82cac42e36d13",
+  "signature": "1e5794994ed91ffa29c4f364229e074d5719cb59b2a5e5df41aa41a921d29d6d8a08b98a00f9129927e09e7dc5710a7a7654f376c377b4c0dab2a9ad7eaee306"
 }
