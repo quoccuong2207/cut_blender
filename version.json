@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Thêm tab Cắt Vùng; hốc lõm nhanh và mượt hơn, thêm thanh Thu Nhỏ Mặt Cắt, sửa thanh Sâu Hốc",
-  "sha256": "cc5788b3b65559afb535f3a80be67bb17f54129cd348e0d7bcf4b22d572ef1c8",
-  "signature": "77df91041d5bd8c1133010eb30f3146e8d92a21bc680ffbfa4d277b40f3f70b72b340dd5817e9c30bf24066d8616130932e74dabbd6f1f7db37a378239c3ce0b"
+  "notes": "Cắt được chỗ dính dù model còn dính nơi khác; không còn tự cắt ra ngoài nét vẽ",
+  "sha256": "41df4f9d76a2f6cb690713ac47e505dcc153cebce56b0b8a1319eea4d6afefc1",
+  "signature": "25f9c73f8f03d2c9ea340f29affb35a5b21bcdcd29500211bad875e23404f37e0d1f829fa5039647eba43e41b3ba57c2692d4dfa1b5632423453b6b0813c010a"
 }
