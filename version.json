@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Chấm điểm sát hơn, viền cắt đẹp, sửa hốc lõm mảnh nhỏ",
-  "sha256": "8754c6568e7baf5c91632d7f39cb9331644f380e67aa651944b49e8124a2e40a",
-  "signature": "2d5f0c38646cd9e0e1942abea8eb0de531ba44b86558972b03cebdf948d502891601561b44275bd979179ad3fbc6e74cace8d80310cd068b367ba2cb81cab906"
+  "notes": "Thêm tab Cắt Vùng; hốc lõm nhanh và mượt hơn, thêm thanh Thu Nhỏ Mặt Cắt, sửa thanh Sâu Hốc",
+  "sha256": "cc5788b3b65559afb535f3a80be67bb17f54129cd348e0d7bcf4b22d572ef1c8",
+  "signature": "77df91041d5bd8c1133010eb30f3146e8d92a21bc680ffbfa4d277b40f3f70b72b340dd5817e9c30bf24066d8616130932e74dabbd6f1f7db37a378239c3ce0b"
 }
