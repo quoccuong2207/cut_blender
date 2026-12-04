@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Cắt được chỗ dính dù model còn dính nơi khác; không còn tự cắt ra ngoài nét vẽ",
-  "sha256": "41df4f9d76a2f6cb690713ac47e505dcc153cebce56b0b8a1319eea4d6afefc1",
-  "signature": "25f9c73f8f03d2c9ea340f29affb35a5b21bcdcd29500211bad875e23404f37e0d1f829fa5039647eba43e41b3ba57c2692d4dfa1b5632423453b6b0813c010a"
+  "notes": "Sửa lỗi tạo chốt/hốc trên Blender 5 (báo lỗi FAST not found)",
+  "sha256": "ee58a713fe71ead384474832b70bbe059b9a5a26b2ffc233598dddc529e20750",
+  "signature": "5b3b0dd7997ad37d0259de1cc806a9acdb47d07760cc148901635e5d8cb7d1c48c0cdd5b0e1e76e4571126a222037b263c87af558cf8c418a3e9664f9bf67a02"
 }
