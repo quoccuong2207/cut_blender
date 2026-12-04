@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Sửa lỗi tạo chốt/hốc trên Blender 5 (báo lỗi FAST not found)",
-  "sha256": "ee58a713fe71ead384474832b70bbe059b9a5a26b2ffc233598dddc529e20750",
-  "signature": "5b3b0dd7997ad37d0259de1cc806a9acdb47d07760cc148901635e5d8cb7d1c48c0cdd5b0e1e76e4571126a222037b263c87af558cf8c418a3e9664f9bf67a02"
+  "notes": "Chạy ổn định hơn trên Blender 5 (tạo chốt/hốc, vẽ vòng); Blender 4 giữ nguyên như cũ",
+  "sha256": "40b7453a418f3f8a4eb7e13fe0142bea461405ecfcfadfe25a4b1be17e9a3c2f",
+  "signature": "cba45cdcdd67ed22d5fddf03518124941db89448979c26fce6bb0878dc3019163fc3d3571cbc900caff650966cc186ee7bd0237b6f9e39e3e43eed476d16f809"
 }
