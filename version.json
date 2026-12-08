@@ -1,7 +1,7 @@
 {
-  "version": "2.0.3",
+  "version": "2.0.4",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Mặt cắt và đáy hốc trên chỗ cong trơn hơn; đường chấm không nhảy sang thành khác ở chi tiết nhỏ; thêm ô Giữ Góc Nhọn",
-  "sha256": "0e1f13f907e60a92bcd22d6d54eb691a4748e316beee9adc979f9c50481bb40c",
-  "signature": "adba4e490ff8df551993104a094fc794de7284113997fe185a730a5ef1b9b3d5d4e58350172597d0902374f3c1c9b475555c607971aa81dd819841e7da5c650e"
+  "notes": "Đường cắt bám rãnh mà vẫn mượt; Hàn Lại xong cắt tiếp được; hốc 100% là cả mặt cắt; nhiều mặt cắt thì bấm chọn chỗ tạo khớp; thêm nút mở file, ô kích thước (cm), mũi tên di chuyển; nhẹ máy hơn",
+  "sha256": "76aa3840abd451711266bc9656f7d0110b3ce8799477ccc60e5197852ffe2ab6",
+  "signature": "c03e6b37e1a611cd485c3e62576f71346f3173320a69721f3a653831be28d83fb562572e0fdcd0ce41f45fbf31b5364496663290475b9bbf22115c9a26703205"
 }
