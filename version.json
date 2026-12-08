@@ -1,7 +1,7 @@
 {
-  "version": "2.0.2",
+  "version": "2.0.3",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Sửa lỗi bản 2.0.1: hốc lõm và chốt bị đặt sai chỗ, không nằm trên mặt cắt. Mảnh đã cắt bằng 2.0.1 hãy cắt lại",
-  "sha256": "98cfc726380ce9f8b69c6ea2d2937631c9303c0006a34796a90f8bb3db391b9f",
-  "signature": "81fe1e768e250eb7964e1aafca34d079d217baa128d1449e686a2f1b4778f1c2c3e77565411d73de7951a767dd217a4b3489823187c0e7161da5d2421cc6b502"
+  "notes": "Mặt cắt và đáy hốc trên chỗ cong trơn hơn; đường chấm không nhảy sang thành khác ở chi tiết nhỏ; thêm ô Giữ Góc Nhọn",
+  "sha256": "0e1f13f907e60a92bcd22d6d54eb691a4748e316beee9adc979f9c50481bb40c",
+  "signature": "adba4e490ff8df551993104a094fc794de7284113997fe185a730a5ef1b9b3d5d4e58350172597d0902374f3c1c9b475555c607971aa81dd819841e7da5c650e"
 }
