@@ -1,7 +1,7 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Mặt cắt mịn hơn (tô mịn, viền vẫn sắc); đáy chốt và hốc lõm phẳng; dây đường cắt nhìn rõ ở mọi cỡ model",
-  "sha256": "0c45302cfadb15c6e7570bc7949c0ba8c50eb5c2eb0106450a81f49fca581d82",
-  "signature": "5dbe2dcf46853cab48492266bf755d235248893426530c1d746fece9667c9ca71ad308c2c98390360c7ed1772262b468a1fd0a8d9d5142a07bc2f54f25810104"
+  "notes": "Sửa lỗi bản 2.0.1: hốc lõm và chốt bị đặt sai chỗ, không nằm trên mặt cắt. Mảnh đã cắt bằng 2.0.1 hãy cắt lại",
+  "sha256": "98cfc726380ce9f8b69c6ea2d2937631c9303c0006a34796a90f8bb3db391b9f",
+  "signature": "81fe1e768e250eb7964e1aafca34d079d217baa128d1449e686a2f1b4778f1c2c3e77565411d73de7951a767dd217a4b3489823187c0e7161da5d2421cc6b502"
 }
