@@ -1,7 +1,7 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.5",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Đường cắt bám rãnh mà vẫn mượt; Hàn Lại xong cắt tiếp được; hốc 100% là cả mặt cắt; nhiều mặt cắt thì bấm chọn chỗ tạo khớp; thêm nút mở file, ô kích thước (cm), mũi tên di chuyển; nhẹ máy hơn",
-  "sha256": "76aa3840abd451711266bc9656f7d0110b3ce8799477ccc60e5197852ffe2ab6",
-  "signature": "c03e6b37e1a611cd485c3e62576f71346f3173320a69721f3a653831be28d83fb562572e0fdcd0ce41f45fbf31b5364496663290475b9bbf22115c9a26703205"
+  "notes": "Cắt Vùng chấm điểm giống tab Cắt, dùng chung điểm, cắt nhanh hơn nhiều, có khe giữa các mảnh; sửa điểm chấm quá nhỏ trên Blender 5",
+  "sha256": "9195ef45380c0e20bbb8958d83badd615fe2f160e2cd37c351eaff5ac66a882d",
+  "signature": "35d538598ed7cdeafd9e54c45106dee6b74f3883d62e9304e8651eee923a641ea6074af24922e32702e3db6dcdb10c15ef24cf9d08b4c733d6d4596ba3665309"
 }
