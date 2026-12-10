@@ -1,7 +1,7 @@
 {
-  "version": "2.0.5",
+  "version": "2.0.6",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Cắt Vùng chấm điểm giống tab Cắt, dùng chung điểm, cắt nhanh hơn nhiều, có khe giữa các mảnh; sửa điểm chấm quá nhỏ trên Blender 5",
-  "sha256": "9195ef45380c0e20bbb8958d83badd615fe2f160e2cd37c351eaff5ac66a882d",
-  "signature": "35d538598ed7cdeafd9e54c45106dee6b74f3883d62e9304e8651eee923a641ea6074af24922e32702e3db6dcdb10c15ef24cf9d08b4c733d6d4596ba3665309"
+  "notes": "Bảng KitCut to gấp đôi, sửa được dây Cắt Vùng, đảo chiều chốt/hốc, cắt được chỗ còn dính cầu nối",
+  "sha256": "bea26917fedff6b92a44edb07da4f4cb554566bb9b718bdf4543f7aa5b13d9a1",
+  "signature": "5d6b9c41e9cfb511573588d93fb1807cfc5d49e4bed3fe4ae60b85872c84f11d64b0dae319362cda60fede6eac4de88ea1ed5322c0e81e23bac7987b6f1a0b0d"
 }
