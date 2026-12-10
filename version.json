@@ -1,7 +1,7 @@
 {
-  "version": "2.0.6",
+  "version": "2.0.7",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Bảng KitCut to gấp đôi, sửa được dây Cắt Vùng, đảo chiều chốt/hốc, cắt được chỗ còn dính cầu nối",
-  "sha256": "bea26917fedff6b92a44edb07da4f4cb554566bb9b718bdf4543f7aa5b13d9a1",
-  "signature": "5d6b9c41e9cfb511573588d93fb1807cfc5d49e4bed3fe4ae60b85872c84f11d64b0dae319362cda60fede6eac4de88ea1ed5322c0e81e23bac7987b6f1a0b0d"
+  "notes": "Thêm Quét / Chọn Rãnh (rê chọn vùng sừng, mắt, vòng cổ), đường chấm đều đẹp hơn, xem trước hốc đảo chiều nhanh hơn, sửa nút cắt bị mờ",
+  "sha256": "6a81b42f74b7c22dc7fdd5ea747be33e6ffb7297aca11898670155fe0460e54f",
+  "signature": "270260368fafdf6ef6ae43069f7ea552e02886753acf0b42c6da8de922c6639663d99d8ded5b01a7cd9ce0a9fdfa602bee4ccc42487cb47a14d76984b3462d0e"
 }
