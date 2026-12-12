@@ -1,7 +1,7 @@
 {
-  "version": "2.0.9",
+  "version": "2.0.10",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Chốt mộng nằm đúng giữa mặt cắt; cắt sát lỗ cắm (viền cổ áo) không còn lấp lỗ",
-  "sha256": "e7c57adae2ede8e760c37bc9813b4cd3ff78140597b46fb842ff30ffdc729fc9",
-  "signature": "26cf9c2838d31fa09d38c9a83b8412a24a44eb36743ed3d2551cfc0715319298062b494756d72dd4414358827fcbcfcee7b017f5f95a44b296cf01cbb119fe00"
+  "notes": "Kích hoạt bằng mã đơn mua trên web",
+  "sha256": "3325be556d523de50ca6a73cfa6cf91293dada7658bdd21b4b38ff3852034757",
+  "signature": "38c052e9ad5adf8f1536e206042a978a4c8ba8ad45afd145f3b63e8cce5b174b62594388397aff73649c55b023f40a40ffbbe9d664ac14f708b31d1e3a096a0b"
 }
