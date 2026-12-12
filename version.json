@@ -1,7 +1,7 @@
 {
-  "version": "2.0.11",
+  "version": "2.0.12",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Chốt xem trước đúng cỡ trên model nhỏ và lớn",
-  "sha256": "41c41d195ae49379508c04533f6a95e40a0364b466076368c0c934bc2f4028fd",
-  "signature": "1fe5fdcce2cebca235852e727ed5f710471f49e6bb26a991d8863cd33cac9d4674c707f53f600eb115a6d257024d273d067da6130b45d3d676400f590606e202"
+  "notes": "Gọn lại: bỏ nút Chấm Bám Rãnh (dùng Quét / Chọn Rãnh)",
+  "sha256": "efd1752f0d1751ac59445c5c64071405d6495e1354222d0dfc52141b91f87ce4",
+  "signature": "abd5e835117858cd568f392bbff2657a6ab7eb3cb147f39c7e9ce912319a9dade03135dca2d3d9e89e50ff6a2f89b0e6b48b8a5cf7555dff32a298396d742d0d"
 }
