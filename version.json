@@ -1,7 +1,7 @@
 {
-  "version": "2.0.13",
+  "version": "2.0.14",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Cắt Vùng: tóc rời không bị cắt theo, không còn vách giữa hai mảnh và dải dính; tạo chốt / hốc rồi vẫn Hàn Lại được",
-  "sha256": "49c4ea29442229593baeb5bd1f56bf28fa6fd495fd3a557c7defb63b49fa76b3",
-  "signature": "bca8abb2e64b92c9c2696c1921208d09e45188573163803f5e4e9a3bd46b1ac13a74680e601ff08fc6fd85d0bebce442bb8a0a906a314153b11dfa4b4c3d2e09"
+  "notes": "Hàn Lại được cả mảnh đã tạo chốt / hốc bằng bản cũ",
+  "sha256": "3a5a3fd2c01088b553f9e2d6d3cb894c460a5194f0bb51f7a134a71736a65ec6",
+  "signature": "1e02315cdc705933e06030548746efcd38c2b7fa316e44c157b2e05120f3aba72e8bd9a325e94f8502b7d21668b4566551018d570ee8293b77d16c3f031eed04"
 }
