@@ -1,7 +1,7 @@
 {
-  "version": "2.0.8",
+  "version": "2.0.9",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Quét / Chọn Rãnh mượt hơn, không giật, chọn được rãnh vòng quanh cổ giày, cổ tay; cắt qua lỗ có sẵn không còn bít lỗ; cắt bám rãnh không lệch sang khe bên cạnh",
-  "sha256": "64694415b499dd2b82fdd6147fe254e76386350256bbdacbb6208ad5353fce04",
-  "signature": "c947de7f4da412278fa9e8a90c1107ad8209efa6854242e2cb0aa9da560168c3ac3c0a1f780ed0e76c4a2999ea7d55b8b1d403ea49cd0a40bc2d29f79adba503"
+  "notes": "Chốt mộng nằm đúng giữa mặt cắt; cắt sát lỗ cắm (viền cổ áo) không còn lấp lỗ",
+  "sha256": "e7c57adae2ede8e760c37bc9813b4cd3ff78140597b46fb842ff30ffdc729fc9",
+  "signature": "26cf9c2838d31fa09d38c9a83b8412a24a44eb36743ed3d2551cfc0715319298062b494756d72dd4414358827fcbcfcee7b017f5f95a44b296cf01cbb119fe00"
 }
