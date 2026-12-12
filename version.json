@@ -1,7 +1,7 @@
 {
-  "version": "2.0.10",
+  "version": "2.0.11",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Kích hoạt bằng mã đơn mua trên web",
-  "sha256": "3325be556d523de50ca6a73cfa6cf91293dada7658bdd21b4b38ff3852034757",
-  "signature": "38c052e9ad5adf8f1536e206042a978a4c8ba8ad45afd145f3b63e8cce5b174b62594388397aff73649c55b023f40a40ffbbe9d664ac14f708b31d1e3a096a0b"
+  "notes": "Chốt xem trước đúng cỡ trên model nhỏ và lớn",
+  "sha256": "41c41d195ae49379508c04533f6a95e40a0364b466076368c0c934bc2f4028fd",
+  "signature": "1fe5fdcce2cebca235852e727ed5f710471f49e6bb26a991d8863cd33cac9d4674c707f53f600eb115a6d257024d273d067da6130b45d3d676400f590606e202"
 }
