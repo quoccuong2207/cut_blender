@@ -1,7 +1,7 @@
 {
-  "version": "2.0.12",
+  "version": "2.0.13",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Gọn lại: bỏ nút Chấm Bám Rãnh (dùng Quét / Chọn Rãnh)",
-  "sha256": "efd1752f0d1751ac59445c5c64071405d6495e1354222d0dfc52141b91f87ce4",
-  "signature": "abd5e835117858cd568f392bbff2657a6ab7eb3cb147f39c7e9ce912319a9dade03135dca2d3d9e89e50ff6a2f89b0e6b48b8a5cf7555dff32a298396d742d0d"
+  "notes": "Cắt Vùng: tóc rời không bị cắt theo, không còn vách giữa hai mảnh và dải dính; tạo chốt / hốc rồi vẫn Hàn Lại được",
+  "sha256": "49c4ea29442229593baeb5bd1f56bf28fa6fd495fd3a557c7defb63b49fa76b3",
+  "signature": "bca8abb2e64b92c9c2696c1921208d09e45188573163803f5e4e9a3bd46b1ac13a74680e601ff08fc6fd85d0bebce442bb8a0a906a314153b11dfa4b4c3d2e09"
 }
