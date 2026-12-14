@@ -1,7 +1,7 @@
 {
-  "version": "2.0.14",
+  "version": "2.0.15",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Hàn Lại được cả mảnh đã tạo chốt / hốc bằng bản cũ",
-  "sha256": "3a5a3fd2c01088b553f9e2d6d3cb894c460a5194f0bb51f7a134a71736a65ec6",
-  "signature": "1e02315cdc705933e06030548746efcd38c2b7fa316e44c157b2e05120f3aba72e8bd9a325e94f8502b7d21668b4566551018d570ee8293b77d16c3f031eed04"
+  "notes": "Xuất STL / OBJ / 3MF; thêm tiếng Anh; Cắt Vùng một dây cắt theo bề mặt",
+  "sha256": "3d58f8a5ba688c9f8ca4fe4505b1bd7948e3cab90b773e5c23618d6b972379f3",
+  "signature": "301ddcf715c11846ae0550cf3d215f5b1afb4d5a4aab8f8c3e0c3c5036b619fc34c416265cd7a59e8f0b56bf9ba49e449c3dbe707b1d075894d25f0fd7c84802"
 }
