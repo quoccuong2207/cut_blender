@@ -1,7 +1,7 @@
 {
-  "version": "2.0.16",
+  "version": "2.0.17",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Bản dùng thử 1 ngày (nút Dùng thử, nút Mua vĩnh viễn); bỏ key KC1 cũ; kiểm hạn key theo thời gian và chống chỉnh lùi giờ",
-  "sha256": "6d3fdef4abd45f1f423dd516f1d0e5e119a1448686866e3f9eabc810a17cdce1",
-  "signature": "8e790fb170035ddef863f23d0c3eb1047ba63a8c8e0a21245c0b7bdcb8cabbfadb7e3a936dbd2a04a3842da9db535996493309d12ef41e447472c8e18b299c06"
+  "notes": "Khách key cũ dùng lại được, không cần nạp key mới; hết lag khi xem trước hốc; chốt bấm chọn từng rãnh, có nút Thêm Chốt; tự cắt mẩu nhỏ còn dính; mặt cắt mịn hơn; sửa lỗi Blender bị sập khi tạo hốc",
+  "sha256": "87b06317c06703a84e245465ff63158b48339da085db0a7c61d9c31eb1e7d5ff",
+  "signature": "924ded9e0e1dbda9cb849ef6284044844e176888ca1841511773ebde9ddbb23724e75c6d48fb7b3d8a28969f89e6cf1169d166e05f6d8b06bef1055d4663fc0e"
 }
