@@ -1,7 +1,7 @@
 {
-  "version": "2.0.18",
+  "version": "2.0.19",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Sửa lỗi không cắt được (báo mặt nắp không kín hết) trên model ghép nhiều khối; nút Mua vĩnh viễn mở trang tiếng Anh khi đang dùng tiếng Anh",
-  "sha256": "47ae3602c0fcb2b3b76ae4ab126b5d844fe313394bb47c1b114aebcf130a6bc8",
-  "signature": "abc2780095ac0c6e82868e8a3bad6d0f8378f7e3664d83681f72eb5703b2a3b00d6e207fca579274b5aca6f288c1380325834da812e9c73d465bd2e149a0d105"
+  "notes": "Đang dùng thử đã nhập được key/mã đơn; dung sai hốc, chốt tự giảm cho chi tiết nhỏ",
+  "sha256": "5aaca3a5df8d94b3ea0b1b617ba22c77022fba59e585f5a69d47c086c0c9d876",
+  "signature": "1cdd0cee74ca93d6b5832285365161a40b2adc77fb363a8a560e092144034a7eec52fde3d54449dd0d2698d1b2c54babf740889037d66d7c39ebe3a1970c1c03"
 }
