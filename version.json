@@ -1,7 +1,7 @@
 {
-  "version": "2.0.19",
+  "version": "2.0.20",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Đang dùng thử đã nhập được key/mã đơn; dung sai hốc, chốt tự giảm cho chi tiết nhỏ",
-  "sha256": "5aaca3a5df8d94b3ea0b1b617ba22c77022fba59e585f5a69d47c086c0c9d876",
-  "signature": "1cdd0cee74ca93d6b5832285365161a40b2adc77fb363a8a560e092144034a7eec52fde3d54449dd0d2698d1b2c54babf740889037d66d7c39ebe3a1970c1c03"
+  "notes": "Thêm nút Lưu, Lưu thành file khác; mở được .blend; sửa hốc 100% khi Đảo Chiều",
+  "sha256": "c5e5a698f8234cdb443010501677ec83453af58123b9a663d55e4227c4024b5d",
+  "signature": "9733ed05b0cb832046d5fe1309c8024825bea81659b3d59b233ff17c8232369ad56ac351559d569ea46712b094ab49eb6b9b6ba66dd06d7e21378dc468e15b09"
 }
