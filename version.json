@@ -1,7 +1,7 @@
 {
-  "version": "2.0.17",
+  "version": "2.0.18",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Khách key cũ dùng lại được, không cần nạp key mới; hết lag khi xem trước hốc; chốt bấm chọn từng rãnh, có nút Thêm Chốt; tự cắt mẩu nhỏ còn dính; mặt cắt mịn hơn; sửa lỗi Blender bị sập khi tạo hốc",
-  "sha256": "87b06317c06703a84e245465ff63158b48339da085db0a7c61d9c31eb1e7d5ff",
-  "signature": "924ded9e0e1dbda9cb849ef6284044844e176888ca1841511773ebde9ddbb23724e75c6d48fb7b3d8a28969f89e6cf1169d166e05f6d8b06bef1055d4663fc0e"
+  "notes": "Sửa lỗi không cắt được (báo mặt nắp không kín hết) trên model ghép nhiều khối; nút Mua vĩnh viễn mở trang tiếng Anh khi đang dùng tiếng Anh",
+  "sha256": "47ae3602c0fcb2b3b76ae4ab126b5d844fe313394bb47c1b114aebcf130a6bc8",
+  "signature": "abc2780095ac0c6e82868e8a3bad6d0f8378f7e3664d83681f72eb5703b2a3b00d6e207fca579274b5aca6f288c1380325834da812e9c73d465bd2e149a0d105"
 }
