@@ -1,7 +1,7 @@
 {
-  "version": "2.0.20",
+  "version": "2.0.21",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Thêm nút Lưu, Lưu thành file khác; mở được .blend; sửa hốc 100% khi Đảo Chiều",
-  "sha256": "c5e5a698f8234cdb443010501677ec83453af58123b9a663d55e4227c4024b5d",
-  "signature": "9733ed05b0cb832046d5fe1309c8024825bea81659b3d59b233ff17c8232369ad56ac351559d569ea46712b094ab49eb6b9b6ba66dd06d7e21378dc468e15b09"
+  "notes": "Thêm tab Nam Châm: đục lỗ tròn ở cả hai phần để dán nam châm (có sẵn nhiều cỡ và tự chọn cỡ); cắt xong và tạo hốc/chốt xong tự làm mượt hai phần; cảnh báo còn dính nhẹ nhàng hơn, màu vàng",
+  "sha256": "6a6bd5065f3dc080e4defbcf410e2b29b6dbac325d4f8bbda860104a98463194",
+  "signature": "80cbe37196f5990f1e8c37044e3e0f8898797c9e9c7d12b8f7685906f9d382bf4da5288cfd7ffc82a8755152b2e930cacb57ea80349c095729bde36d190d6609"
 }
