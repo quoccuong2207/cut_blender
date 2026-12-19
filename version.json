@@ -1,7 +1,7 @@
 {
-  "version": "2.0.23",
+  "version": "2.0.24",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Nam châm: khi có nhiều mặt cắt, bấm ĐỤC LỖ NAM CHÂM rồi rê chuột tới mặt muốn đặt (mặt sáng lên), bấm chuột để đục ngay mặt đó. Làm được cả sau khi đã đúc hốc lõm: lỗ nằm đúng đầu chốt của chân.",
-  "sha256": "7c8af134b79f4bdcf4e51f3ba57a5cc5e40c9039a26e830199d4f261fefbb0b2",
-  "signature": "447d2190e273635386fc84fad41ee3f19823589f3141e8e6c1573183fe5e5d997880f7d731a57ecfe2d79a7364219d90c6a219f31f0853650eb493e5513ddd06"
+  "notes": "Máy Mac: mã máy cố định theo phần cứng, đổi wifi hay đổi tên máy không còn mất key. Key đã cấp trước đây cho máy Mac vẫn dùng được như cũ.",
+  "sha256": "d0942ea0bf55c66f967b39012c79b28f8c98a9a00b8fca810d78f700e20f7b94",
+  "signature": "460d119f521064ac638ca82ce67643bd78ca1cc200d7e98dbb60557529e6d3a06e7179dc931e76fa9a3dc3c6730d91e2fabcb6841f5659ca985476ded6b64b00"
 }
