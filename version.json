@@ -1,7 +1,7 @@
 {
-  "version": "2.0.25",
+  "version": "2.0.26",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Cắt Vùng: model đã đổi vị trí hoặc kích thước bằng tool giờ cắt được (tự áp Location/Scale trước khi cắt), hết lỗi \"khối cắt ra rỗng\" và hết lag lâu. Hết lỗi \"thể tích các mảnh không khớp\" xảy ra ngẫu nhiên. Hai dây chung điểm cắt ra hai khối khít nhau, chỉ còn một vách chung, không sót lớp mỏng. Vẽ dây: chấm điểm đầu nằm đúng chỗ bấm; dây giữa hai điểm bám mặt và bớt gợn.",
-  "sha256": "e1013bb835f32d932a5e6179e0553c96539a7d062070d8a8a52aa7a1ad57566d",
-  "signature": "8f7097efe8bc8b356a0a5da663a25b4a913361b32204d5385e4cf400ded4119753878c598b9f5df99301f0b1b27d267f9082e925e0c5bf7b389b6df4d368390f"
+  "notes": "Cắt Vùng: cắt nhiều dây mép sạch hơn, không sót vụn da, mép chung giữa hai mảnh là một đường, nhanh hơn nhiều; hết lỗi \"các dây ghép lại không ra một hốc kín\" khi các dây chung điểm mà có dung sai. Khi cắt nhiều dây, khe dung sai nay khít ở mặt ngoài và rộng dần vào đáy. Tách khối: model nặng đỡ bị đứng máy, nhanh hơn, nhất là khi cắt xong còn dính chỗ khác; bấm ESC giữa chừng thì model giữ nguyên.",
+  "sha256": "ccd93fa82fc418eebe9eb6e9fa0b18e65ed6f1ce071f2d7a584e23abd2961ae3",
+  "signature": "c6e2f7428c4e52d89b7ca989be580663b0db2ecb0856beb1b21dd8384a2ae927c97846085476eb19be280808427bf2d1de783592a2adfc219d4f0200e02c3c04"
 }
