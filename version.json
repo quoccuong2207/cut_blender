@@ -1,7 +1,7 @@
 {
-  "version": "2.0.22",
+  "version": "2.0.23",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Sửa lỗi bấm Xem Trước Chốt / Thêm Chốt bị báo lỗi ở bản 2.0.21 (cả chốt thường và nam châm); đục lỗ nam châm chạy được trên model nặng và mặt cắt cong; nam châm tự đặt ngay đầu chốt khi mặt cắt đã có chốt; báo rõ hơn khi chỗ quá nhỏ",
-  "sha256": "e841419524344a134068d2db4b838056833bdf866db8d7742beb8182f5b85780",
-  "signature": "65c81acb47e0b7e2f9aca8400d9dff87c674eebd3942d898747ec050839e6c308a6b1139e1e011e405af387fdae0447f221fcd05b3e6f5d101b8e92e8853da0a"
+  "notes": "Nam châm: khi có nhiều mặt cắt, bấm ĐỤC LỖ NAM CHÂM rồi rê chuột tới mặt muốn đặt (mặt sáng lên), bấm chuột để đục ngay mặt đó. Làm được cả sau khi đã đúc hốc lõm: lỗ nằm đúng đầu chốt của chân.",
+  "sha256": "7c8af134b79f4bdcf4e51f3ba57a5cc5e40c9039a26e830199d4f261fefbb0b2",
+  "signature": "447d2190e273635386fc84fad41ee3f19823589f3141e8e6c1573183fe5e5d997880f7d731a57ecfe2d79a7364219d90c6a219f31f0853650eb493e5513ddd06"
 }
