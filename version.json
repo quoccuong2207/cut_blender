@@ -1,7 +1,7 @@
 {
-  "version": "2.0.21",
+  "version": "2.0.22",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Thêm tab Nam Châm: đục lỗ tròn ở cả hai phần để dán nam châm (có sẵn nhiều cỡ và tự chọn cỡ); cắt xong và tạo hốc/chốt xong tự làm mượt hai phần; cảnh báo còn dính nhẹ nhàng hơn, màu vàng",
-  "sha256": "6a6bd5065f3dc080e4defbcf410e2b29b6dbac325d4f8bbda860104a98463194",
-  "signature": "80cbe37196f5990f1e8c37044e3e0f8898797c9e9c7d12b8f7685906f9d382bf4da5288cfd7ffc82a8755152b2e930cacb57ea80349c095729bde36d190d6609"
+  "notes": "Sửa lỗi bấm Xem Trước Chốt / Thêm Chốt bị báo lỗi ở bản 2.0.21 (cả chốt thường và nam châm); đục lỗ nam châm chạy được trên model nặng và mặt cắt cong; nam châm tự đặt ngay đầu chốt khi mặt cắt đã có chốt; báo rõ hơn khi chỗ quá nhỏ",
+  "sha256": "e841419524344a134068d2db4b838056833bdf866db8d7742beb8182f5b85780",
+  "signature": "65c81acb47e0b7e2f9aca8400d9dff87c674eebd3942d898747ec050839e6c308a6b1139e1e011e405af387fdae0447f221fcd05b3e6f5d101b8e92e8853da0a"
 }
