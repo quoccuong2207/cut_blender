@@ -1,7 +1,7 @@
 {
-  "version": "2.0.24",
+  "version": "2.0.25",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Máy Mac: mã máy cố định theo phần cứng, đổi wifi hay đổi tên máy không còn mất key. Key đã cấp trước đây cho máy Mac vẫn dùng được như cũ.",
-  "sha256": "d0942ea0bf55c66f967b39012c79b28f8c98a9a00b8fca810d78f700e20f7b94",
-  "signature": "460d119f521064ac638ca82ce67643bd78ca1cc200d7e98dbb60557529e6d3a06e7179dc931e76fa9a3dc3c6730d91e2fabcb6841f5659ca985476ded6b64b00"
+  "notes": "Cắt Vùng: model đã đổi vị trí hoặc kích thước bằng tool giờ cắt được (tự áp Location/Scale trước khi cắt), hết lỗi \"khối cắt ra rỗng\" và hết lag lâu. Hết lỗi \"thể tích các mảnh không khớp\" xảy ra ngẫu nhiên. Hai dây chung điểm cắt ra hai khối khít nhau, chỉ còn một vách chung, không sót lớp mỏng. Vẽ dây: chấm điểm đầu nằm đúng chỗ bấm; dây giữa hai điểm bám mặt và bớt gợn.",
+  "sha256": "e1013bb835f32d932a5e6179e0553c96539a7d062070d8a8a52aa7a1ad57566d",
+  "signature": "8f7097efe8bc8b356a0a5da663a25b4a913361b32204d5385e4cf400ded4119753878c598b9f5df99301f0b1b27d267f9082e925e0c5bf7b389b6df4d368390f"
 }
