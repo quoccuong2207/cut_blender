@@ -1,7 +1,7 @@
 {
-  "version": "2.0.26",
+  "version": "2.0.27",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Cắt Vùng: cắt nhiều dây mép sạch hơn, không sót vụn da, mép chung giữa hai mảnh là một đường, nhanh hơn nhiều; hết lỗi \"các dây ghép lại không ra một hốc kín\" khi các dây chung điểm mà có dung sai. Khi cắt nhiều dây, khe dung sai nay khít ở mặt ngoài và rộng dần vào đáy. Tách khối: model nặng đỡ bị đứng máy, nhanh hơn, nhất là khi cắt xong còn dính chỗ khác; bấm ESC giữa chừng thì model giữ nguyên.",
-  "sha256": "ccd93fa82fc418eebe9eb6e9fa0b18e65ed6f1ce071f2d7a584e23abd2961ae3",
-  "signature": "c6e2f7428c4e52d89b7ca989be580663b0db2ecb0856beb1b21dd8384a2ae927c97846085476eb19be280808427bf2d1de783592a2adfc219d4f0200e02c3c04"
+  "notes": "Tách khối: tự cắt chỗ còn dính giờ chỉ làm ở chỗ sát đường bạn vẽ và nhỏ hơn hẳn đường đó, tính theo cỡ đường vẽ chứ không theo cỡ model; không còn tự cắt nhầm nhánh bên cạnh trên model lớn, model cỡ nào cũng cho kết quả như nhau. Chỗ còn dính mà không tự cắt thì tool báo và đặt con trỏ 3D ở đó.",
+  "sha256": "e301d106bc2c15c1024ba0f160c56ab094d2e6c412da3b0a9f58a6a9e6ac3a79",
+  "signature": "1531f83c5a810249228ae76342899fcc3a3eaa503c4b8e861fb88096c7089afb8a5ddab1a5f13ea05fdd2a396b854bbcd060e7046bb631f7c2ed6fcb37e4e400"
 }
