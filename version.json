@@ -1,7 +1,7 @@
 {
-  "version": "2.0.27",
+  "version": "2.0.28",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Tách khối: tự cắt chỗ còn dính giờ chỉ làm ở chỗ sát đường bạn vẽ và nhỏ hơn hẳn đường đó, tính theo cỡ đường vẽ chứ không theo cỡ model; không còn tự cắt nhầm nhánh bên cạnh trên model lớn, model cỡ nào cũng cho kết quả như nhau. Chỗ còn dính mà không tự cắt thì tool báo và đặt con trỏ 3D ở đó.",
-  "sha256": "e301d106bc2c15c1024ba0f160c56ab094d2e6c412da3b0a9f58a6a9e6ac3a79",
-  "signature": "1531f83c5a810249228ae76342899fcc3a3eaa503c4b8e861fb88096c7089afb8a5ddab1a5f13ea05fdd2a396b854bbcd060e7046bb631f7c2ed6fcb37e4e400"
+  "notes": "Hốc Lõm: dưới 100% hốc vẫn theo dáng mặt cắt nhưng càng thu nhỏ càng bo tròn mượt, tâm đứng yên khi kéo thanh; nam châm nằm trong hốc (đầu đuôi cắm và đáy hốc), không còn nằm trên vành mép, thêm nhiều nam châm trong một hốc được. Chỉ một kiểu xem trước (chốt, hốc, mặt cắt) hiện cùng lúc; tạo khớp xong tự tắt xem trước và trả Đảo Chiều về mặc định. Vẽ dây: Ctrl+Z lùi từng bước (kể cả khi đã khép vòng và khi vừa thoát công cụ), Ctrl+Shift+Z làm lại. Cắt: mép cắt ở khe rãnh mượt hơn (da nhàu sát mép và răng cưa nhỏ của mép được làm phẳng, hai mảnh vẫn khít); tự cắt chỗ còn dính chỉ ở chỗ sát và nhỏ hơn đường vẽ.",
+  "sha256": "8af3f4e29923821f1bfb73edcfd7ea03cc397e57c34626ec75d35b55013cafec",
+  "signature": "6ec5fc6fd8e6facdb0fa03ecdc66cd92f607662a0522e2fe83d867a7a8611d6a859e9e96591b635161343e334d281a75c53cadc243866e4c8c3bcf977e1b3d06"
 }
