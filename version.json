@@ -1,7 +1,7 @@
 {
-  "version": "2.0.28",
+  "version": "2.0.29",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Hốc Lõm: dưới 100% hốc vẫn theo dáng mặt cắt nhưng càng thu nhỏ càng bo tròn mượt, tâm đứng yên khi kéo thanh; nam châm nằm trong hốc (đầu đuôi cắm và đáy hốc), không còn nằm trên vành mép, thêm nhiều nam châm trong một hốc được. Chỉ một kiểu xem trước (chốt, hốc, mặt cắt) hiện cùng lúc; tạo khớp xong tự tắt xem trước và trả Đảo Chiều về mặc định. Vẽ dây: Ctrl+Z lùi từng bước (kể cả khi đã khép vòng và khi vừa thoát công cụ), Ctrl+Shift+Z làm lại. Cắt: mép cắt ở khe rãnh mượt hơn (da nhàu sát mép và răng cưa nhỏ của mép được làm phẳng, hai mảnh vẫn khít); tự cắt chỗ còn dính chỉ ở chỗ sát và nhỏ hơn đường vẽ.",
-  "sha256": "8af3f4e29923821f1bfb73edcfd7ea03cc397e57c34626ec75d35b55013cafec",
-  "signature": "6ec5fc6fd8e6facdb0fa03ecdc66cd92f607662a0522e2fe83d867a7a8611d6a859e9e96591b635161343e334d281a75c53cadc243866e4c8c3bcf977e1b3d06"
+  "notes": "Dung sai: Hốc Lõm, Chốt âm dương và Cắt Vùng dùng đúng số bạn đặt, không còn tự giảm khi mảnh nhỏ (chỉ giảm khi hình quá hẹp không làm được, và có báo). Mối ghép nhỏ sẽ lỏng hơn bản trước với cùng con số; nếu muốn chặt hơn thì giảm dung sai. Cắt Vùng: khe hở có ngay từ mép mặt da, khớp đường trắng xem trước (trước đây mép trên sát nhau, khe chỉ có dưới đáy).",
+  "sha256": "3c837577ca3a50e1e6ee1855cecde7127177c2fbef773181a051a246d9206e75",
+  "signature": "7f0f7ee66617fcafe467070738f16e934859dc66109be2697c02180ed1cf5a0cf87d1ab5ed2427f58b21c1357a4483f0677527a0ee08fb6ee8f4fd4d9edbf00a"
 }
