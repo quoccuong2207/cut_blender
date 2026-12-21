@@ -1,7 +1,7 @@
 {
-  "version": "2.0.29",
+  "version": "2.0.30",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Dung sai: Hốc Lõm, Chốt âm dương và Cắt Vùng dùng đúng số bạn đặt, không còn tự giảm khi mảnh nhỏ (chỉ giảm khi hình quá hẹp không làm được, và có báo). Mối ghép nhỏ sẽ lỏng hơn bản trước với cùng con số; nếu muốn chặt hơn thì giảm dung sai. Cắt Vùng: khe hở có ngay từ mép mặt da, khớp đường trắng xem trước (trước đây mép trên sát nhau, khe chỉ có dưới đáy).",
-  "sha256": "3c837577ca3a50e1e6ee1855cecde7127177c2fbef773181a051a246d9206e75",
-  "signature": "7f0f7ee66617fcafe467070738f16e934859dc66109be2697c02180ed1cf5a0cf87d1ab5ed2427f58b21c1357a4483f0677527a0ee08fb6ee8f4fd4d9edbf00a"
+  "notes": "Mới: nút Đối Xứng (Bước A) lật đường cắt sang bên kia model, bấm Tách là cắt cả hai bên (hai tay, hai chân). Làm chốt, hốc, nam châm: bấm chọn được mọi mặt cắt nối với Phần A / Phần B, tool tự chọn đúng cặp mảnh. Tùy chọn Nâng cao mới: Tự Làm Mịn Sau Cắt (tắt để tự chỉnh Shade) và Đóng Nắp Mặt Cắt (tắt để nút Tách cho ra mảnh vỏ hở, làm dày ở phần mềm khác trước khi in). Tạo Hốc nhanh hơn trên model nặng (khoảng 1/3 thời gian). Ẩn nút Hít Rãnh Lõm vì chấm điểm đã tự bám rãnh.",
+  "sha256": "2db0550ec737754dc987c649f25e7c1bfa3740f3ab797da34ddac77b41a1065c",
+  "signature": "58113d8184d09d6cba3ed819bbaea31f53bec80a2e990a257b81e8a5027c16c9b6bc4034c84f113b27013d11a8ff6f8f3da52cd4a95a8b4ec364fdcd9852d403"
 }
