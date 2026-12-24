@@ -1,7 +1,7 @@
 {
-  "version": "2.0.30",
+  "version": "2.0.31",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Mới: nút Đối Xứng (Bước A) lật đường cắt sang bên kia model, bấm Tách là cắt cả hai bên (hai tay, hai chân). Làm chốt, hốc, nam châm: bấm chọn được mọi mặt cắt nối với Phần A / Phần B, tool tự chọn đúng cặp mảnh. Tùy chọn Nâng cao mới: Tự Làm Mịn Sau Cắt (tắt để tự chỉnh Shade) và Đóng Nắp Mặt Cắt (tắt để nút Tách cho ra mảnh vỏ hở, làm dày ở phần mềm khác trước khi in). Tạo Hốc nhanh hơn trên model nặng (khoảng 1/3 thời gian). Ẩn nút Hít Rãnh Lõm vì chấm điểm đã tự bám rãnh.",
-  "sha256": "2db0550ec737754dc987c649f25e7c1bfa3740f3ab797da34ddac77b41a1065c",
-  "signature": "58113d8184d09d6cba3ed819bbaea31f53bec80a2e990a257b81e8a5027c16c9b6bc4034c84f113b27013d11a8ff6f8f3da52cd4a95a8b4ec364fdcd9852d403"
+  "notes": "Mới: nút Hàn Thành 1 Khối cho model ghép từ nhiều khối (trước đây cắt không rời), mở model thì tự quét và hỏi có hàn lại không. Cắt Vùng: mặc định hít rãnh, bấm Tắt Hít Rãnh thì dây đi thẳng đúng nét vẽ, giữ góc nhọn, xoay hình không đổi dây. Thêm chấm mới thì dây đã vẽ đứng yên. Đang vẽ mà bấm nút khác thì chạy luôn, xem trước cũ tự tắt. Cắt nhanh hơn trên model nặng. Cắt lỗi giữa chừng không mất model.",
+  "sha256": "4aa6ac72e07c422e3febd3217c49187cef23863117fed8dbb4a24945883d5bbb",
+  "signature": "5fd070f07102535f207225a8d990b6788354f000a1e1ae0e1185a09e83b20e8216b4147c16ef15703fda708408f07e3031b0e5cdb56193b179a4ef427b19570e"
 }
