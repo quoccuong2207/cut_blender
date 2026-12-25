@@ -1,7 +1,7 @@
 {
-  "version": "2.0.31",
+  "version": "2.0.32",
   "download_url": "https://raw.githubusercontent.com/quoccuong2207/cut_blender/main/KitCut_Standard_v1.0.zip",
-  "notes": "Mới: nút Hàn Thành 1 Khối cho model ghép từ nhiều khối (trước đây cắt không rời), mở model thì tự quét và hỏi có hàn lại không. Cắt Vùng: mặc định hít rãnh, bấm Tắt Hít Rãnh thì dây đi thẳng đúng nét vẽ, giữ góc nhọn, xoay hình không đổi dây. Thêm chấm mới thì dây đã vẽ đứng yên. Đang vẽ mà bấm nút khác thì chạy luôn, xem trước cũ tự tắt. Cắt nhanh hơn trên model nặng. Cắt lỗi giữa chừng không mất model.",
-  "sha256": "4aa6ac72e07c422e3febd3217c49187cef23863117fed8dbb4a24945883d5bbb",
-  "signature": "5fd070f07102535f207225a8d990b6788354f000a1e1ae0e1185a09e83b20e8216b4147c16ef15703fda708408f07e3031b0e5cdb56193b179a4ef427b19570e"
+  "notes": "Mới: Cắt Phẳng thay cho Rê Quấn Vòng. Rê chuột lên model để thấy trước đường cắt, bấm để đặt tấm, rồi kéo mũi tên để dời, kéo vòng để nghiêng, hoặc nhập vị trí theo mm. Mặt cắt phẳng, không uốn theo da. Một tấm cắt được nhiều chỗ cùng lúc (ví dụ bốn chân), rồi đúc chốt cho từng mặt cắt. Bật Chỉ Cắt Khúc Đang Chỉ để chỉ cắt đúng khúc bạn chỉ.",
+  "sha256": "6cb4d36c1b581fe0a6e2810fbec0787cc3456aa4e057c644428499a065d61ee5",
+  "signature": "02b27cd33c5a6b6d65573124089ae1a1beb8331ca17703ebedfe3f2f43d78ad74ab527c367a84ecf998e15acc371624881cac870125157e7155c953c10c83107"
 }
